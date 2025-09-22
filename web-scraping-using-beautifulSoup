@@ -1,0 +1,23 @@
+ import requests
+ from bs4 import BeautifulSoup
+
+
+ url = 'https://www.flipkart.com/search?q=laptop&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=on&as=off'
+
+ response = requests.get(url)
+
+ html_file = BeautifulSoup(response.text, "html.parser")
+
+ #print(html_file.prettify())
+ product=[]
+ prince=[]
+ rating=[]
+ products=soup.find('div',attrs={'class':'_4rR01T'})
+ print(products.text)
+ import json
+
+data={
+    "Name":"pagal","age":23
+}
+parded=json.loads(data)
+print(parded)
